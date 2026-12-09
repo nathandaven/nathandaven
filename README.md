@@ -5,9 +5,9 @@ Currently Senior SWE, ECP. Prev. NCR, GA Tech, others.
 
 Commits
    568 ┤     ⡀                                      ⣠⣧⣀⡀ 
-   229 ┤     ⣧                                ⡀     ⣿⣿⣿⡇ 
-    92 ┤     ⣿⣤⣦⡀                   ⣀        ⣼⣷⣠⣾⣇ ⢠⣿⣿⣿⣷ 
-    37 ┤     ⣿⣿⣿⣷⣀⣠⣆   ⡆       ⣄⢀⣄ ⢰⣿⣷⡄     ⢀⣿⣿⣿⣿⣿⡄⢸⣿⣿⣿⣿⣀
+   229 ┤     ⣧                                ⡀     ⣿⣿⣿⣧ 
+    92 ┤     ⣿⣤⣦⡀                   ⣀        ⣼⣷⣠⣾⣇ ⢠⣿⣿⣿⣿⣿
+    37 ┤     ⣿⣿⣿⣷⣀⣠⣆   ⡆       ⣄⢀⣄ ⢰⣿⣷⡄     ⢀⣿⣿⣿⣿⣿⡄⢸⣿⣿⣿⣿⣿
     14 ┤⡀   ⢰⣿⣿⣿⣿⣿⣿⣿⣶⡆ ⣿⡀ ⣀⡀  ⣸⣿⣿⣿⣿⣿⣿⣿⣧     ⢸⣿⣿⣿⣿⣿⣿⣾⣿⣿⣿⣿⣿
      5 ┤⣧  ⡄⢸⣿⣿⣿⣿⣿⣿⣿⣿⣇⢰⣿⣿⣾⣿⡇ ⢀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⡀  ⣠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
      1 ┤⣿⡆⢀⣇⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⢸⣿⣿⣿⣿⣷ ⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⢀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
@@ -15,20 +15,20 @@ Commits
         Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec
 Repos
   ████████████▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒░░░░⣿⣿⣿⣿⣷⣷⣷⣶⣶⣶⣦⣦⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄
-        █ vault 22.7%  ▓ dotfiles 15.9%  ▒ sapphire 12.2%
-           ░ glowstone 7.7%  ⣿ homelab 7.6%  ⣷ slice 5.5%
-                 ⣶ orc 5.1%  ⣦ tinter 4.2%  ⣄ other 19.2%
+        █ vault 22.1%  ▓ dotfiles 15.8%  ▒ sapphire 11.9%
+           ░ glowstone 7.5%  ⣿ homelab 7.4%  ⣷ slice 5.3%
+                 ⣶ orc 4.9%  ⣦ tinter 4.1%  ⣄ other 20.9%
 Languages
-  ██████████████▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒░░░░░░░⣿⣿⣿⣿⣿⣷⣷⣷⣶⣶⣦⣄⣄⣄
-       █ TypeScript 25.2%  ▓ Go 21.2%  ▒ JavaScript 14.7%
-                ░ Rust 12.9%  ⣿ Shell 9.6%  ⣷ Python 5.6%
-                   ⣶ Lua 3.3%  ⣦ Astro 2.3%  ⣄ other 5.4%
+  █████████████▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒░░░░░░░░⣿⣿⣿⣿⣿⣷⣷⣷⣷⣶⣶⣦⣄⣄⣄
+             █ TypeScript 24.2%  ▓ Go 20.7%  ▒ Rust 14.7%
+          ░ JavaScript 14.1%  ⣿ Shell 9.4%  ⣷ Python 6.5%
+                   ⣶ Lua 3.2%  ⣦ Astro 2.2%  ⣄ other 5.2%
 Sources
   █████████████████████████████████████████████████████░░
                            █ forgejo 96.9%  ░ github 3.1%
 
-3,335 commits across 47 repos (2025-12-02 to 2026-12-08).
-Last updated 2026-12-08 via <forgejo>/nathan/clout.
+3,422 commits across 48 repos (2025-12-03 to 2026-12-09).
+Last updated 2026-12-09 via <forgejo>/nathan/clout.
 Note: These stats only include personal work.
 ```
 <!--END_SECTION:clout-->
