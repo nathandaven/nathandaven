@@ -5,30 +5,30 @@ Currently Senior SWE, ECP. Prev. NCR, GA Tech, others.
 
 Commits
    568 ┤   ⡀                                      ⣠⣧⣀⣀⣴⡇ 
-   229 ┤   ⣧                                ⡀     ⣿⣿⣿⣿⣿⡇ 
+   229 ┤   ⣧                                ⡀     ⣿⣿⣿⣿⣿⣧ 
     92 ┤   ⣿⣤⣦⡀                   ⣀        ⣼⣷⣠⣾⣇ ⢠⣿⣿⣿⣿⣿⣿ 
-    37 ┤   ⣿⣿⣿⣷⣀⣠⣆   ⡆       ⣄⢀⣄ ⢰⣿⣷⡄     ⢀⣿⣿⣿⣿⣿⡄⢸⣿⣿⣿⣿⣿⣿ 
-    14 ┤  ⢰⣿⣿⣿⣿⣿⣿⣿⣶⡆ ⣿⡀ ⣀⡀  ⣸⣿⣿⣿⣿⣿⣿⣿⣧     ⢸⣿⣿⣿⣿⣿⣿⣾⣿⣿⣿⣿⣿⣿⣶
+    37 ┤   ⣿⣿⣿⣷⣀⣠⣆   ⡆       ⣄⢀⣄ ⢰⣿⣷⡄     ⢀⣿⣿⣿⣿⣿⡄⢸⣿⣿⣿⣿⣿⣿⣿
+    14 ┤  ⢰⣿⣿⣿⣿⣿⣿⣿⣶⡆ ⣿⡀ ⣀⡀  ⣸⣿⣿⣿⣿⣿⣿⣿⣧     ⢸⣿⣿⣿⣿⣿⣿⣾⣿⣿⣿⣿⣿⣿⣿
      5 ┤ ⡄⢸⣿⣿⣿⣿⣿⣿⣿⣿⣇⢰⣿⣿⣾⣿⡇ ⢀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⡀  ⣠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
      1 ┤⢀⣇⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⢸⣿⣿⣿⣿⣷ ⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⢀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
      0 ┤⣸⣿⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣾⣿⣿⣿⣿⣿⣰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
         Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec
 Repos
-  ██████████▓▓▓▓▓▓▓▓▓▒▒▒▒▒░░░░⣿⣿⣿⣿⣷⣷⣷⣷⣶⣶⣶⣦⣦⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄
-         █ vault 18.4%  ▓ dotfiles 15.5%  ▒ sapphire 9.6%
-          ░ homelab 7.5%  ⣿ frypan 6.9%  ⣷ glowstone 6.5%
-             ⣶ freakbob 4.9%  ⣦ slice 4.3%  ⣄ other 26.3%
+  ██████████▓▓▓▓▓▓▓▓▒▒▒▒▒░░░░⣿⣿⣿⣿⣷⣷⣷⣷⣶⣶⣶⣦⣦⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄
+         █ vault 18.3%  ▓ dotfiles 15.3%  ▒ sapphire 9.5%
+          ░ homelab 7.4%  ⣿ frypan 6.9%  ⣷ glowstone 6.5%
+             ⣶ freakbob 4.9%  ⣦ slice 4.2%  ⣄ other 26.9%
 Languages
-  █████████████▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒░░░░░░░⣿⣿⣿⣿⣿⣷⣷⣷⣶⣶⣦⣄⣄⣄
-             █ TypeScript 22.8%  ▓ Go 22.2%  ▒ Rust 15.6%
-          ░ JavaScript 13.0%  ⣿ Shell 9.1%  ⣷ Python 5.7%
-                   ⣶ Lua 3.4%  ⣦ Astro 1.9%  ⣄ other 6.4%
+  ████████████▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒░░░░░░░⣿⣿⣿⣿⣿⣷⣷⣷⣶⣶⣦⣄⣄⣄⣄⣄
+             █ TypeScript 21.9%  ▓ Go 21.3%  ▒ Rust 15.0%
+          ░ JavaScript 12.7%  ⣿ Shell 8.8%  ⣷ Python 5.5%
+                       ⣶ Lua 3.3%  ⣦ C 2.2%  ⣄ other 9.3%
 Sources
-  █████████████████████████████████████████████████████░░
-                           █ forgejo 95.9%  ░ github 4.1%
+  ████████████████████████████████████████████████████░░░
+                           █ forgejo 95.1%  ░ github 4.9%
 
-4,247 commits across 54 repos (2025-12-15 to 2026-12-21).
-Last updated 2026-12-21 via <forgejo>/nathan/clout.
+4,286 commits across 56 repos (2025-12-16 to 2026-12-22).
+Last updated 2026-12-22 via <forgejo>/nathan/clout.
 Note: These stats only include personal work.
 ```
 <!--END_SECTION:clout-->
