@@ -12,10 +12,10 @@ Commits
      5 ┤⠀⡄⢸⣿⣿⣿⣿⣿⣿⣿⣶⣿⣿⣰⣿⡇⠀⣰⣿⣿⣿⣿⣿⣿⣿⣿⣀⡀⠀⢀⣦⣼⣿⣿⣿⣿⣼⣿⣿⣿⣿⣿⣿⣿
      2 ┤⢀⣇⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⢀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
      0 ┤⣸⣿⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
-        Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec
+        Jan Feb Mar Apr May Jun  Jul Aug Sep Oct Nov Dec
 Repos
   ██████████▓▓▓▓▓▓▓▓▒▒▒▒▒░░░░⣿⣿⣿⣿⣷⣷⣷⣶⣶⣶⣦⣦⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄⣄
-         █ vault 18.0%  ▓ dotfiles 15.4%  ▒ sapphire 9.4%
+         █ vault 17.9%  ▓ dotfiles 15.4%  ▒ sapphire 9.3%
           ░ homelab 7.3%  ⣿ frypan 6.8%  ⣷ glowstone 6.4%
              ⣶ freakbob 4.8%  ⣦ slice 4.2%  ⣄ other 27.9%
 Languages
@@ -25,9 +25,9 @@ Languages
                        ⣶ Lua 3.1%  ⣦ C 2.2%  ⣄ other 8.9%
 Sources
   ████████████████████████████████████████████████████░░░
-                           █ forgejo 94.9%  ░ github 5.1%
+                           █ forgejo 94.8%  ░ github 5.2%
 
-4,361 commits across 57 repos (2025-12-19 to 2026-12-25).
+4,366 commits across 57 repos (2025-12-19 to 2026-12-25).
 Last updated 2026-12-25 via <forgejo>/nathan/clout.
 Note: These stats only include personal work.
 ```
